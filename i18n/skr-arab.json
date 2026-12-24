@@ -1,8 +1,28 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"blockinactive-table-username": "ورتݨ ناں"
+	"blockinactive-desc": "اوہ سارے ورتن آلے بند کریندی ہے جیڑھے آخری لاگ ان توں خاص ݙینھاں توں پہلے لاگ ان کائنی کریندے۔",
+	"blockinactive-special-intro": "ہیٹھ بند تھیوݨ آلے غیر فعال ورتن آلیاں دی لسٹ ہے۔ جیہناں دی آخری لاگ ان تاریخ >= $1 ݙینھ پہلے ہے اوہ غیر فعال سمجھے ویندن تے آخری لاگ ان توں $2 ݙینھ بعد بند تھی ویسن۔ اوہناں کوں بند تھیوݨ توں $3 ݙینھ پہلے انتباہ ای میل ملسی تے اصل بند توں بعد ہک ای میل ملسی۔",
+	"blockinactive": "غیر فعال کھاتے بند کرو",
+	"blockinactive-table-username": "ورتݨ ناں",
+	"blockinactive-table-userid": "ورتن آلا id",
+	"blockinactive-table-inactivetime": "غیر فعال ویلا",
+	"blockinactive-table-emailsent": "ای میل بھیڄی ڳئی",
+	"blockinactive-table-actions": "کارروائیاں",
+	"blockinactive-action-block": "بند کرو",
+	"blockinactive-config-threshold": "کھاتے کوں غیر فعال سمجھݨ آلے ݙینھ",
+	"blockinactive-config-daysblock": "بند کرݨ شروع کرݨ آلے ݙینھ",
+	"blockinactive-config-warningdaysleft": "بند احتیاط انتباہ بھیڄݨ آلے ݙینھ",
+	"blockinactive-config-mail-subject": "انتباہ! تُہاݙا وکی کھاتہ جلد بند تھی ویسی",
+	"blockinactive-config-mail-body": "تُہاݙا وکی کھاتہ جلد خودکار بند تھی ویسی کیوں جو ایہ غیر فعال رہ ڳئے۔ ایندے توں بچݨ کیتے، مہربانی کرکے {{SITENAME}} تے لاگ ان کرو، جیندے نال تُہاݙا کھاتہ فعال تھی ویسی تے بند تھیوݨ توں بچ ویسی۔",
+	"blockinactive-config-mail-block-subject": "تُہاݙا وکی کھاتہ بند تھی ڳئے",
+	"blockinactive-config-mail-block-body": "تُہاݙا وکی کھاتہ خودکار بند تھی ڳئے کیوں جو ایہ غیر فعال رہ ڳئے۔ اپݨا کھاتہ ٻہوں بحال کرݨ کیتے، مہربانی کرکے {{SITENAME}} سسٹم منتظم نال رابطہ کرو۔",
+	"action-blockinactive": "غیر فعال کھاتے بند کرو",
+	"right-blockinactive": "غیر فعال کھاتے روکو",
+	"right-alwaysactive": "غیر فعالی کیتے روک توں بچ کے لنگھو",
+	"action-alwaysactive": "غیر فعالیت دی وجہ بند توں بچو"
 }
